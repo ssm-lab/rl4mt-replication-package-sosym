@@ -139,7 +139,6 @@ def plot(random_processed, unadvised_processed, advised_processed, plot_type, sa
             random_processed.columns, random_processed.iloc[0], label='Random', color='black', linestyle=':')
         lines.append(line_random)
         labels.append('Random')
-        ax.set_box_aspect(1)
         ax.set_xlabel('Episode', fontsize=16)
         ax.set_ylabel('Cumulative Reward', fontsize=16)
         ax.set_yscale(yscale)
