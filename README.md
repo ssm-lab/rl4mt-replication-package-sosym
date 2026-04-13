@@ -1,10 +1,9 @@
 # Replication package
 
-### for the paper _Complex Model Transformations by Reinforcement Learning with Uncertain Human Guidance_.
-(Accepted for [MODELS 2025](https://2025.models-conf.com/track/models-2025-research-papers).)
+### for the paper _TODO: Add paper name_.
+
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.16321499.svg)](https://doi.org/10.5281/zenodo.16321499)
 
 
 ## About
@@ -241,20 +240,32 @@ The map used in the experiments:
 
 
 #### Oracle - 100% advice quota
-<img src="https://github.com/ssm-lab/rl4mt-replication-package/blob/main/04-results/png/plot_allRewardData_linear.png" alt="Oracle 100% - Linear scale" width="300">
-<img src="https://github.com/ssm-lab/rl4mt-replication-package/blob/main/04-results/png/plot_allRewardData_log.png" alt="Oracle 100% - Log scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_allRewardData_linear.png" alt="Oracle 100% - Linear scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_allRewardData_advice_mean_linear.png" alt="Oracle 100% - Mean linear scale" width="300">
+
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_allRewardData_log.png" alt="Oracle 100% - Log scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_allRewardData_advice_mean_log.png" alt="Oracle 100% - Mean log scale" width="300">
 
 #### Oracle - 20% advice quota
-<img src="https://github.com/ssm-lab/rl4mt-replication-package/blob/main/04-results/png/plot_holesAndGoalRewardData_linear.png" alt="Oracle 20% - Linear scale" width="300">
-<img src="https://github.com/ssm-lab/rl4mt-replication-package/blob/main/04-results/png/plot_holesAndGoalRewardData_log.png" alt="Oracle 20% - Log scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_holesAndGoalRewardData_linear.png" alt="Oracle 20% - Linear scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_holesAndGoalRewardData_advice_mean_linear.png" alt="Oracle 20% - Mean linear scale" width="300">
+
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_holesAndGoalRewardData_log.png" alt="Oracle 20% - Log scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_holesAndGoalRewardData_advice_mean_log.png" alt="Oracle 20% - Mean log scale" width="300">
 
 #### Single human - 10% advice quota
-<img src="https://github.com/ssm-lab/rl4mt-replication-package/blob/main/04-results/png/plot_human10RewardData_linear.png" alt="Human 10% - Linear scale" width="300">
-<img src="https://github.com/ssm-lab/rl4mt-replication-package/blob/main/04-results/png/plot_human10RewardData_log.png" alt="Human 10% - Log scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_human10RewardData_linear.png" alt="Human 10% - Linear scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_human10RewardData_advice_mean_linear.png" alt="Human 10% - Mean linear scale" width="300">
+
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_human10RewardData_log.png" alt="Human 10% - Log scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_human10RewardData_advice_mean_log.png" alt="Human 10% - Mean log scale" width="300">
 
 #### Single human - 5% advice quota
-<img src="https://github.com/ssm-lab/rl4mt-replication-package/blob/main/04-results/png/plot_human5RewardData_linear.png" alt="Human 5% - Linear scale" width="300">
-<img src="https://github.com/ssm-lab/rl4mt-replication-package/blob/main/04-results/png/plot_human5RewardData_log.png" alt="Human 5% - Log scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_human5RewardData_linear.png" alt="Human 5% - Linear scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_human5RewardData_advice_mean_linear.png" alt="Human 5% - Mean linear scale" width="300">
+
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_human5RewardData_log.png" alt="Human 5% - Log scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_human5RewardData_advice_mean_log.png" alt="Human 5% - Mean log scale" width="300">
 
 ### Two cooperating humans
 
@@ -281,9 +292,16 @@ The map used in the experiments:
 </table>
 
 #### Two cooperating humans - 10% advice quota each (total 20%)
-<img src="https://github.com/ssm-lab/rl4mt-replication-package/blob/main/04-results/png/plot_coop10RewardData_linear.png" alt="Two coopearting human with 10% each - Linear scale" width="300">
-<img src="https://github.com/ssm-lab/rl4mt-replication-package/blob/main/04-results/png/plot_coop10RewardData_log.png" alt="Two coopearting human with 10% each - Log scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_coop10RewardData_linear.png" alt="Two coopearting human with 10% each - Linear scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_coop10RewardData_advice_mean_linear.png" alt="Two coopearting human with 10% each - Mean linear scale" width="300">
+
+
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_coop10RewardData_log.png" alt="Two coopearting human with 10% each - Log scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_coop10RewardData_advice_mean_log.png" alt="Two coopearting human with 10% each - Mean log scale" width="300">
 
 #### Two cooperating humans - 5% advice quota each (total 10%)
-<img src="https://github.com/ssm-lab/rl4mt-replication-package/blob/main/04-results/png/plot_coop5RewardData_linear.png" alt="Two coopearting human with 5% each - Linear scale" width="300">
-<img src="https://github.com/ssm-lab/rl4mt-replication-package/blob/main/04-results/png/plot_coop5RewardData_log.png" alt="Two coopearting human with 5% each - Log scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_coop5RewardData_linear.png" alt="Two coopearting human with 5% each - Linear scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_coop5RewardData_advice_mean_linear.png" alt="Two coopearting human with 5% each - Mean linear scale" width="300">
+
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_coop5RewardData_log.png" alt="Two coopearting human with 5% each - Log scale" width="300">
+<img src="https://github.com/dagenaik/rl4mt-replication-package-SOSYM/blob/main/04-results/png/plot_coop5RewardData_advice_mean_log.png" alt="Two coopearting human with 5% each - Mean log scale" width="300">
