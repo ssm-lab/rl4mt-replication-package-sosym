@@ -1,6 +1,6 @@
 # Replication package
 
-### for the paper _TODO: Add paper name_.
+### for the article *Foundations for Complex Model Transformations by Reinforcement Learning with Uncertain Human Guidance*.
 
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
