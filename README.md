@@ -29,14 +29,16 @@ Model-driven engineering problems often require complex model transformations (M
   - `coop10ParallelRewardData.csv` - Cumulative rewards of an agent advised by two cooperating human advisors (one located at top right, one located at bottom left) who each advise about 10% of the states
   - `coop5SequentialRewardData.csv` - Cumulative rewards of an agent advised by two cooperating human advisors (one located at top left, one located at bottom right) who each advise about 5% of the states
   - `coop5ParallelRewardData.csv` - Cumulative rewards of an agent advised by two cooperating human advisors (one located at top right, one located at bottom left) who each advise about 5% of the states
+  - `evaluation/` - Evaluation results for trained policies, organized by configuration and uncertainty level. Each group contains `episodes.csv` (success and number of actions per episode) and `trajectories.csv` (the complete action sequence for each episode)
 - `03-analysis` - Contains Python analysis scripts to obtain the results in the `04-results` folder
-- `04-results` - Contains the plots and statistical significance values that are used in the publication
+- `04-results` - Contains the plots, statistical significance values, and evaluation statistics that are used in the publication
 
 
 ## Reproduction of analysis
 - Install the required Python packages by running `pip install -r .\03-analysis\requirements.txt` from the root folder.
 - For the charts, run `python .\03-analysis\plotting.py` from the root folder and follow the instructions. Results will be generated into `04-results` in two formats, in the respective `pdf` and `png` subfolders.
 - For the significance tests, run `python .\03-analysis\t_test.py > 04-results/significance/results.txt` from the root folder. Results will be generated into `04-results/significance` in a textual tabular format.
+- For evaluation statistics, run `python 03-analysis/analyze_evaluation.py` from the root folder. Results will be generated into `04-results/evaluation/`.
 
 **NOTE:** The above steps have been tested with `python>=3.8 && python<=3.13`.
 
@@ -151,6 +153,14 @@ In this experiment, two *human* advisors gives advice about 5% of the problem sp
 	- `runAdvisedAgentCoop(CoopExperimentMode.PARALLEL_5)`
 2. Save and run `LakeTestCoop.xtend`
 3. Rename `rewardData.csv` to `coop5ParallelRewardData.csv`
+
+#### Evaluation of trained policies
+
+This evaluation measures the final performance of saved policies.
+
+1. Collect the saved policies from the training experiments. Preserve and rename each experiment's `data/policyData.csv` before running the next experiment.
+2. Place these files in `tests/ca.mcmaster.ssm.rl4mt.examples.lake.tests/data/policyData/` in the tool repository, using the filenames listed in `FILES` in `LakePolicyEvaluationTest.xtend`.
+3. Run `LakePolicyEvaluationTest` using the JUnit Plug-in Test configuration described above.
 
 
 ## Experiment setup
