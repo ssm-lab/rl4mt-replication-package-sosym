@@ -277,6 +277,17 @@ def plot_advice_envelope(advised_processed, unadvised_processed, random_processe
         plt.close(fig_log)
 
 
+def print_final_rewards(random_processed, unadvised_processed, advised_processed, plot_type):
+    """Print the final values of the same mean curves passed to the plot."""
+    print(f"\nFinal mean cumulative rewards: {plot_type.name}")
+    print(f"  Random:    {random_processed.iloc[0, -1]:.3f}")
+    print(f"  Unadvised: {unadvised_processed.iloc[0, -1]:.3f}")
+    for label, row in advised_processed.iterrows():
+        name = f"u={label:g} (plot label)" if plot_type.is_synthetic() else row["Type"].capitalize()
+        print(f"  {name}: {row.iloc[-1]:.3f}")
+    print()
+
+
 def process_and_plot(plot_type: PlotType, save_plot=False, show_plot=True):
     advised_processed = None
     random_data = pd.read_csv(f"{inputFolder}/randomRewardData.csv", header=None)
@@ -290,6 +301,7 @@ def process_and_plot(plot_type: PlotType, save_plot=False, show_plot=True):
         u_values = [0.0, 0.2, 0.4, 0.6, 0.8]
         advised_processed = process_synthetic(advised_data, u_values)
         assert advised_processed is not None, "advised_processed was not set for plot_type"
+        print_final_rewards(random_processed, unadvised_processed, advised_processed, plot_type)
         plot(random_processed, unadvised_processed, advised_processed,
              plot_type, save_plot, show_plot)
         plot_advice_envelope(advised_processed,
@@ -303,6 +315,7 @@ def process_and_plot(plot_type: PlotType, save_plot=False, show_plot=True):
             [sequential_data, parallel_data], ignore_index=True)
         advised_processed = process_human(advised_data)
         assert advised_processed is not None, "advised_processed was not set for plot_type"
+        print_final_rewards(random_processed, unadvised_processed, advised_processed, plot_type)
         plot(random_processed, unadvised_processed, advised_processed,
              plot_type, save_plot, show_plot)
         plot_advice_envelope(advised_processed,
